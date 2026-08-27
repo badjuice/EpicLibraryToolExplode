@@ -1,0 +1,13 @@
+# Journals are machine-local operation state, never source.
+journal.json
+
+# Test scratch, should already live in TEMP but just in case.
+epictest-*/
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.swp
+*~
